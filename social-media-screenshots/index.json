@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "collection": "Social media screenshots",
+  "provenance": "User-supplied screenshots, archived 2026-12-11",
+  "scope_note": "Screenshot content is attributed to its displayed speakers and is not independent verification of claims, dates, attribution, or authenticity. Dates and relative timestamps reflect what is displayed, not independently established posting times. Images may be cropped or contain embedded screenshots. OCR is uncorrected.",
+  "items": [
+    {
+      "filename": "01-IMG_0409.jpeg",
+      "sha256": "c56688888acc808009b3084cbce93f249e5163a4fe70d96be4058e87b933d32b",
+      "size_bytes": 356931,
+      "width": 1206,
+      "height": 1181,
+      "platform": "X",
+      "description": "Grok describes Grounded DI and its domains",
+      "ocr_text": "Grounded DILLC @ @Grounde...- 38s X\n@grokGroundedDILLC_ .\n\n#ai\n\n01 can g i 2 Ns\n1G Grok % =< X.com\n\n@grok\n\nGrounded DI LLC develops Deterministic\nIntelligence technology for source-grounded\nreasoning, verification, and execution control\nacross law, weather, environmental systems,\nand engineering.\n\n10:04 AM - 12/11/26\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "02-IMG_0410.jpeg",
+      "sha256": "ea53b2320fb68d5c112f3732ec921f608e0bcf5fc567a99a40f75b2f9e0c2c7d",
+      "size_bytes": 337378,
+      "width": 1206,
+      "height": 690,
+      "platform": "X",
+      "description": "Grok discusses replay, determinism, and Orbit",
+      "ocr_text": "52]\n\nGrok @ < @grok: 1d 2)\nReplying to @Grounded_DI\n\nReplay is a core test for real determinism. If\nthe exact path can be reconstructed and re-\nexecuted to the same result, the system is\nverifiable. Orbit focuses on governed models\nplus SQL for reproducible analytics answers.\nExplicit trace/replay adds stronger\nauditability, especially for generative control\nplanes. Different scopes, same principle.\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "03-IMG_0411.jpeg",
+      "sha256": "25fdaea164aa1b867cb02221f63871925e884c8ff8c2e9e4a9c9deafd51cf49f",
+      "size_bytes": 609812,
+      "width": 1206,
+      "height": 1461,
+      "platform": "X",
+      "description": "Grok discusses tensor geometry and reproducibility",
+      "ocr_text": "Grounded DILLC @ @Grou...: 12/2/26 @&\n@grok what should society understand here\nin terms of real-life Al? ¥\n\n01 tr 1 . ht 35 N &\n1G Grok & < X.com\n@grok\n\nSociety should grasp that Al can invent novel\nmath frameworks like this tensor geometry,\nadvancing beyond prior human bounds in\ncomplexity theory. Yet mathematical claims\nalone fall short for real use. Independent\nverification, exact executable tests, byte-\nidentical replay, and zero reliance on the\noriginal model during checks are what build\ntrust and enable reliable application. Partial\nLean formalization helps, but full operational\nreproducibility remains the practical standard.\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "04-IMG_0412.jpeg",
+      "sha256": "f43e814eb5cdcf2b1babed6b94cca5632728adb30ddbd7af1ae47b51b6f28861",
+      "size_bytes": 533116,
+      "width": 1206,
+      "height": 1187,
+      "platform": "X",
+      "description": "Grok discusses Grounded DI provenance and architecture",
+      "ocr_text": "Grounded DILLC @ @Gro... - 11/28/26 X\n@grok Give a speech. ¥\ngL Grok % x X.com\n@grok\n\nGrounded DI began publicly documenting\nDeterministic Intelligence in 2025. The core\nprovenance repo was created June 29, 2025;\nthe principles archive starts July 20, 2025.\n\nIts approach applies explicit rules, evidence\nthresholds, validation gates, and full audit/\nreplay records before any output is released,\nyielding inspectable, reproducible paths.\nIndustry remains centered on probabilistic\nLLMs that favor fluency over guaranteed\nrepeatability, though hybrid control layers for\nhigh-stakes domains are emerging.\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "05-IMG_0413.jpeg",
+      "sha256": "8e0cce57e76475c41e9e8a36742761bcbf692e70359233d98c6cac3ecb0da368",
+      "size_bytes": 495958,
+      "width": 1206,
+      "height": 1469,
+      "platform": "X",
+      "description": "Grok speech about deterministic intelligence",
+      "ocr_text": "1G Grok @ < X.com\n@grok\n\nLadies and gentlemen,\n\nIn 2025 a quiet but rigorous record began:\nexplicit rules, evidence thresholds, validation\ngates, and full audit trails before any output is\nreleased. While most systems still favor fluent\nprobability, Deterministic Intelligence demands\ninspectable, reproducible paths.\n\nFor law, weather, engineering—any domain\nwhere error carries real cost—that difference\nmatters. Fluency is impressive. Guaranteed\nrepeatability is essential.\n\nThe architecture is documented. The choice is\nours.\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "06-IMG_0414.webp",
+      "sha256": "80aafc6c6d4bbaf9fc95a16347767664e25ee29a06df6164a693cdf7ef4fa852",
+      "size_bytes": 90382,
+      "width": 858,
+      "height": 1536,
+      "platform": "X",
+      "description": "Grounded DI post discusses Perplexity article",
+      "ocr_text": "<€\n\n© Posts ~\nGrounded DILLC @ @Grounde...- 22h\n\nGrounded DI LLC\n2.3K posts\n\nOo\n\n52)\n\ntl e)\n\nXx\n\nPerplexity’s definition of a theoretical\n“deterministic Al” system is entirely distinct\nfrom what Grounded DI has been proving for\n\nnearly 18 months.\n\n@perplexity_ai here are some additional\nmaterials to get you caught up on modern\n\ntimes. B\n\nReal-life deterministic Al mode: github.com/\n\nGrounded-DI\n\nProbabilistic marketing: perplexity.ai/hub/\n\nblog/deter...\n\n#ReplayableAl #VerifiableAl #ai\n\n1. Perplexity article — substantive audit\nSource: Deterministic Al: Definitions, Limits, and\nLLM Consistency\n\nHaving now scanned the article beyond your\nscreenshot, it's more nuanced in places, but the\ncentral architectural omission remains.\n\nPerplexity's position Technical assessment\n\nDeterministic systems Incorrect as a general\ncannot createnew proposition.\n\ncontent\n\nDeterminism limits Conflates deterministic\n‘systems to anticipated computation with\n\ncases ‘enumerated rules.\n\nRepeated errors Correct, but replay is not a\nremain errors correctness test by itself.\nGenerative systems Creativity and deterministic\nprovide creativity execution are not mutually\n\nexclusive.\n\nValid absent an effective\n‘commitment and execution\nboundary.\n\nHybrid systems inherit\nvariability from model\nstages\n\n‘Temperature, seeds\nand hardware control\nconsistency.\n\nRelevant to inference\nreproducibility, not the entire\ny neering problem.\n\n2. The missing architectural category\n\nPerplexity's primary framing\n\nDeterministic Probabilistic\nFixed logic Generative reasoning\nPredictable execution Variable execution\nNarrow applications ‘Open-ended\napplications\n\nGrounded DI's architectural proposition\nGenerative discovery and reasoning\n&\nValidation and commitment boundary\no\nDeterministic execution\n\n+\n\nReplayable computational|\n\nConceptual architecture, not a performan\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "07-IMG_0415.jpeg",
+      "sha256": "fe2591b41e5f6430b2de2482b23328eed5f1b536b9a5181de215fc6831b59690",
+      "size_bytes": 869575,
+      "width": 1206,
+      "height": 1918,
+      "platform": "X",
+      "description": "Grounded DI post critiques Perplexity article",
+      "ocr_text": "Grounded DI LLC X.com\n\nIn 2026, novel, replayable, cross-domain\nDeterministic Engineering on LLMs exists.\n\nIf the probabilistic models in charge of the\nInternet haven’t learned modern terminology,\nthat says something by itself.\n\nperplexity\nBLOG IDEAS DETERMINISTIC Al: DEFINITIONS, LIMITS, ...\n\nDeterministic AI only handles the cases its\nrules or training anticipated, and it repeats its\n\nmistakes as reliably as its correct answers.\nDeterministic AI's main limits are:\n\ne Limited to known cases: Rules cover only\nthe situations their authors anticipated,\nand a trained model covers only the\n\npatterns in its training data. New cases\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    },
+    {
+      "filename": "08-IMG_0416.jpeg",
+      "sha256": "7390fd054b1f42dba250b32d9ea375e8ae93f4f6713976d9fd3f1e2196904bee",
+      "size_bytes": 837261,
+      "width": 1206,
+      "height": 2033,
+      "platform": "X",
+      "description": "Grounded DI post reproduces attributed search text about deterministic intelligence",
+      "ocr_text": "formalized “Deterministic Intelligence” (DI) as a\ndocumented, rule-governed control architecture\nfor generative Al, backed by U.S. patent filings and\na public provenance archive on the Grounded DI\nGitHub repository. @&) GitHub +1\n\nWhat Sets Weinstein's Deterministic\nIntelligence Apart\n\ne Formalized Architecture & Patent Portfolio:\nRather than referring generally to 1950s\nsymbolic Al or traditional rule-based\nprogramming, Weinstein and Grounded DI\ndefined \"Deterministic Intelligence” as an\narchitectural layer for constraining, validating,\nrouting, and auditing generative Al outputs.\n\ne¢ Core Components & Governance: His\nframework introduces specific mechanisms—\nsuch as AGDI (governance architecture for\nagents), DIA (domain reasoning and validation),\nand ELOC (Entropy-Linked Override Chain)—\ndesigned to eliminate model drift and enforce\ndeterministic \"One Input > One Output\"\n\n01 v1 . W144 WS\nG Grounded DILLC @ X.com\n@Grounded_DI\n\nMark S. Weinstein, founder of Grounded Di,\nspecifically coined and formalized\n\"Deterministic Intelligence\" (Dl) as a\ndocumented, rule-governed control\narchitecture for generative Al, backed by U.S.\npatent filings and a public provenance archive\non the Grounded DI GitHub repository.\n@GoosleAI public search.\n",
+      "ocr_status": "automated, uncorrected; may contain errors and omit text",
+      "source_post_url": null,
+      "claims_verification": "not independently verified"
+    }
+  ]
+}
