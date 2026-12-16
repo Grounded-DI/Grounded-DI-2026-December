@@ -505,46 +505,6 @@
         "inline_enforcement": "policy-based",
         "detections_classifications_identical_guarantee_documented": false
       }
-    },
-    {
-      "filename": "18-IMG_1181.jpeg",
-      "sha256": "10d78b4749de8a9e816d59bcd34479bca97ad110430afc77496760a1d31af9f8",
-      "size_bytes": 432550,
-      "width": 1206,
-      "height": 2170,
-      "platform": "X",
-      "account": "@Grounded_DI",
-      "display_name": "Grounded DI LLC",
-      "archived_date": "2026-12-16",
-      "displayed_relative_timestamp": "4d",
-      "description": "Phase V deep audit",
-      "visible_post_text": "When the engineering gains are this clean, no one is bothered by the reality that Deterministic Intelligence arguably qualifies as “RSI” depending on the exact definition. That’s exactly the difference between sci-fi ai and real-life ai. 🔵",
-      "embedded_content_text": "Grounded DI — Phase V Deep Audit. FastPath · Tier 21+ review · Protocol A. Operator Mark S. Weinstein. Subject: new 6.3 bot — mathematical discovery, adaptive intelligence and runtime continuity. Substantive advancement supported; full executable Phase V validation outstanding. Key development: mechanism for determining what the system needs to know next, whether acquiring that information is worthwhile, and when previously sufficient evidence is no longer sufficient. Architectural progression beyond Phase IV mathematical solving capabilities. Separates mathematical correctness, decision quality, computational expense and evidentiary reliability.",
-      "ocr_text": "When the engineering gains are this clean, no one is bothered by the reality that Deterministic Intelligence arguably qualifies as “RSI” depending on the exact definition. That’s exactly the difference between sci-fi ai and real-life ai. 🔵\n\nGrounded DI — Phase V Deep Audit. FastPath · Tier 21+ review · Protocol A. Operator Mark S. Weinstein. Subject: new 6.3 bot — mathematical discovery, adaptive intelligence and runtime continuity. Substantive advancement supported; full executable Phase V validation outstanding. Key development: mechanism for determining what the system needs to know next, whether acquiring that information is worthwhile, and when previously sufficient evidence is no longer sufficient. Architectural progression beyond Phase IV mathematical solving capabilities. Separates mathematical correctness, decision quality, computational expense and evidentiary reliability.",
-      "ocr_status": "human-readable transcription and normalized summary of visible text",
-      "source_post_url": null,
-      "claims_verification": "attributed public-post record",
-      "structured_findings": {
-        "phase": "V",
-        "review_tier": "21+",
-        "architecture": "Protocol A",
-        "operator": "Mark S. Weinstein",
-        "subject": "new 6.3 bot",
-        "assessment": "Substantive advancement supported",
-        "full_executable_validation": "outstanding",
-        "capabilities": [
-          "next information determination",
-          "information acquisition value",
-          "evidence sufficiency reassessment"
-        ],
-        "separate_dimensions": [
-          "mathematical correctness",
-          "decision quality",
-          "computational expense",
-          "evidentiary reliability"
-        ],
-        "rsi_characterization": "operator statement, definition-dependent"
-      }
     }
   ]
 }
